@@ -1,0 +1,39 @@
+@* Recebe a coleção de pets carregada pela ação Index do controller. *@
+@model IEnumerable<Petshop_MVC.Models.Pet>
+
+<h2>Pets Cadastrados</h2>
+
+@* A tabela mostra cada pet e oferece links para as ações do CRUD. *@
+<table>
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Tutor</th>
+            <th>Nome</th>
+            <th>Especie</th>
+            <th>Raca</th>
+            <th>Data de Nascimento</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @* Gera uma linha para cada pet retornado pelo banco. *@
+        @foreach (var pet in Model)
+        {
+            <tr>
+                <td>@pet.Id</td>
+                <td>@pet.Tutor</td>
+                <td>@pet.Nome</td>
+                <td>@pet.Especie</td>
+                <td>@pet.Raca</td>
+                <td>@pet.DataNascimento?.ToString("dd/MM/yyyy")</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@pet.Id">Editar</a> |
+                    <a asp-action="Delete" asp-route-id="@pet.Id">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Create">Cadastrar Novo Pet</a>

@@ -1,0 +1,47 @@
+# Configurações locais e credenciais
+**/appsettings.Local.json
+**/.env
+**/.env.*
+!.env.example
+**/secrets.json
+
+# Dados e bancos locais
+**/MassaDeDados*
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+
+# Compilações e caches
+**/bin/
+**/obj/
+**/out/
+**/build/
+**/dist/
+**/target/
+**/__pycache__/
+**/*.py[cod]
+**/*.class
+**/*.dll
+**/*.exe
+**/*.pdb
+**/*.o
+**/*.a
+**/*.so
+
+# Arquivos de IDE
+**/.vs/
+**/.vscode/
+**/.idea/
+**/.cursor/
+**/*.iml
+**/*.suo
+**/*.user
+**/*.cache
+
+# Arquivos compactados, PDFs de aula e artefatos grandes
+**/*.zip
+TP/Materiais_Aula/
+
+# SO
+.DS_Store
+Thumbs.db

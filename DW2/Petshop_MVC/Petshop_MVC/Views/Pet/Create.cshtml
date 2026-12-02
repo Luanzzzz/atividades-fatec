@@ -1,0 +1,37 @@
+@* Esta View usa o modelo Pet para receber os valores digitados no formulário. *@
+@model Petshop_MVC.Models.Pet
+
+<h2>Cadastrar Pet</h2>
+
+@* Envia os dados para a ação POST Create do PetController. *@
+<form asp-action="Create" method="post">
+    @* Cada campo está vinculado à propriedade correspondente do modelo Pet. *@
+    <div>
+        <label asp-for="Tutor"></label>
+        <input asp-for="Tutor" placeholder="Tutor" />
+    </div>
+
+    <div>
+        <label asp-for="Nome"></label>
+        <input asp-for="Nome" placeholder="Nome" />
+    </div>
+
+    <div>
+        <label asp-for="Especie"></label>
+        <input asp-for="Especie" placeholder="Espécie" />
+    </div>
+
+    <div>
+        <label asp-for="Raca"></label>
+        <input asp-for="Raca" placeholder="Raça" />
+    </div>
+
+    <div>
+        <label asp-for="DataNascimento"></label>
+        <input asp-for="DataNascimento" type="date" />
+    </div>
+
+    <button type="submit">Cadastrar</button>
+</form>
+
+<a asp-action="Index">Voltar</a>

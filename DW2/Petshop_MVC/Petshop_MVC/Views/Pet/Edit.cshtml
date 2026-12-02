@@ -1,0 +1,40 @@
+@* Recebe o pet encontrado pelo Id e mostra os dados atuais para edição. *@
+@model Petshop_MVC.Models.Pet
+
+<h2>Editar Pet</h2>
+
+@* Envia as alterações para o POST Edit e mantém o Id na rota. *@
+<form asp-action="Edit" asp-route-id="@Model.Id" method="post">
+    @* Campo oculto preserva a chave primária ao enviar o formulário. *@
+    <input type="hidden" asp-for="Id" />
+
+    @* Campos vinculados às propriedades editáveis do pet. *@
+    <div>
+        <label asp-for="Tutor"></label>
+        <input asp-for="Tutor" placeholder="Tutor" />
+    </div>
+
+    <div>
+        <label asp-for="Nome"></label>
+        <input asp-for="Nome" placeholder="Nome" />
+    </div>
+
+    <div>
+        <label asp-for="Especie"></label>
+        <input asp-for="Especie" placeholder="Espécie" />
+    </div>
+
+    <div>
+        <label asp-for="Raca"></label>
+        <input asp-for="Raca" placeholder="Raça" />
+    </div>
+
+    <div>
+        <label asp-for="DataNascimento"></label>
+        <input asp-for="DataNascimento" type="date" />
+    </div>
+
+    <button type="submit">Salvar</button>
+</form>
+
+<a asp-action="Index">Voltar</a>

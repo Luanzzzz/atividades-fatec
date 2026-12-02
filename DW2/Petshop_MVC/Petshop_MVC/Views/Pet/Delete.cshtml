@@ -1,0 +1,13 @@
+@* Recebe o pet selecionado para exibir os dados antes de excluir. *@
+@model Petshop_MVC.Models.Pet
+
+<h2>Excluir Pet</h2>
+<p>Tem certeza que deseja excluir o pet <strong>@Model.Nome</strong>?</p>
+
+@* Envia a confirmação ao POST DeleteConfirmed com o Id do registro. *@
+<form asp-action="DeleteConfirmed" method="post">
+    <input type="hidden" asp-for="Id" />
+    <input type="submit" value="Excluir" class="btn btn-danger" />
+    @* Cancelar volta à listagem sem enviar a exclusão. *@
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
